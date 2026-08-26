@@ -58,3 +58,25 @@ python -m pytest CupTest.py -v
 ## Result
 
 18 passed.
+
+## AI Use Disclosure
+
+Per the CSCI 4316 course syllabus (Lee, 2026, "AI Policy"), which requires that
+students cite any AI-generated material that informed their work:
+
+Claude (Anthropic, Opus 5) was used to draft the initial implementation of
+`GradeCalculator.py`, `GradeCalculatorTest.py`, `warmup/Cup.py`, and
+`warmup/CupTest.py`, and to draft this README. The author reviewed the code,
+ran the test suite, and verified the results (18 passed / 5 passed).
+
+Each source file carries the same disclosure in its header comment.
+
+## References
+
+Anthropic. (2026). *Claude* (Opus 5) [Large language model]. https://claude.ai
+
+Lee, Y. (2026). *CSCI 4316 Software Engineering I course syllabus, Fall 2026*.
+Texas A&M University-San Antonio. See `../docs/CSCI_4316_Syllabus_FA26.pdf`.
+
+pytest Development Team. (2026). *pytest* (Version 9.1.1) [Software].
+https://docs.pytest.org/

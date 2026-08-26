@@ -1,3 +1,13 @@
+# CSCI 4316 Software Engineering I - Fall 2026 - Dr. Young Lee
+# In-Class Activity 1: Unit Testing (CupTest warm-up)
+# Author: Adrian Cisneros
+#
+# AI Use Disclosure (per the course syllabus AI Policy):
+# Claude (Anthropic, Opus 5) was used to draft the Cup warm-up tests in this file.
+# The author reviewed the code, ran the test suite, and verified the output.
+# Reference: Anthropic. (2026). Claude (Opus 5) [Large language model].
+#            https://claude.ai
+
 """CupTest - warm-up unit tests for Cup."""
 
 import pytest
